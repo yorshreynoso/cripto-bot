@@ -1,0 +1,26 @@
+{
+  "name": "cripto-bot",
+  "version": "1.0.0",
+  "description": "Backtest de estrategia de velas e indicadores en Binance (fase 1)",
+  "main": "backtest.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "backtest": "node backtest.js",
+    "acciones": "node acciones.js",
+    "cartera": "node cartera.js",    "test": "node test/pruebas.js",
+    "paper": "node paper.js",
+    "paper:programar": "powershell -ExecutionPolicy Bypass -File programar-tarea.ps1",
+    "paper:estado": "powershell -ExecutionPolicy Bypass -File estado-paper.ps1",
+    "paper:quitar": "powershell -ExecutionPolicy Bypass -File programar-tarea.ps1 -Quitar",
+    "telegram:prueba": "node src/telegram.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "ccxt": "^4.5.94"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
